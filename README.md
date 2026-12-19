@@ -36,3 +36,5 @@ Google Colab
 Dataset:
 
 Kaggle Garbage Classification Dataset
+
+Project created under the supervision of Epsilon AI: https://epsilonaiglobal.com/
